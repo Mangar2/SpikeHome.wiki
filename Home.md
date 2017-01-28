@@ -31,7 +31,7 @@ documented in RS485State.h
 * l: Notifies about light state. Sends the amount of seconds the light will be switched on. If a 0 is send the light is switched off
 * m: Notifies about a move. Value = 1 on movement and Value = 0 on no movement
 * n: Notifies about a move. Value = 1 on movement and Value = 0 on no movement. Used to distinguish movement detectors "m" type and "n" type
-* w: Notifies about window state - value == 1 window is open, value == 0 window is closed
+* o: Notifies about window state - value == 1 window is open, value == 0 window is closed
 * p: Notifies about air pressure. The value must be multiplied by 2 to get the pressure
 * r: Notifies about a read error of a device (currently only DHT22)
 * s: Notifies about a system temperature. 't' is used for room temperature and 's' is used to measure internal temperatures to check system health
