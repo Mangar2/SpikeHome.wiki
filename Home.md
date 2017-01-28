@@ -18,7 +18,7 @@ The SpikeHome library is a major part of my home automation project. It allows t
 ##Documentation of notification keys##
 The library communication between objects (sensors, actors) and the pc is based on a key/value data exchange. Because space is limited key is an 8 Bit unsigned value and value is 16 Bit unsigned. The currently supported keys are documented here. If you use additional keys, please use values > 127 as the library will limit its keys to values <= 127 in future.
 
-The keys can be found in NotifyTarget.h
+The constants defining the keys can be found in NotifyTarget.h
 
 * a: Notifies the server about the current communication state of the token bases RS485 protocol. States are
 documented in RS485State.h
